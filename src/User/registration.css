@@ -1,0 +1,58 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.profileHeader{
+  text-align: center;
+  margin: 10px;
+}
+.form_container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.form_box{
+  width: 25vw;
+  border: 2px solid black;
+  border-radius: 8px;
+  padding: 20px;
+}
+.box_area{
+  display: flex;
+  justify-content: space-around;
+  padding-top: 2rem;
+  display: flex;
+  gap: 10px;
+}
+.inptBox{
+  border-radius: 5px;
+  padding: 5px;
+}
+.svBtn{
+  display: flex;
+  justify-content: center;
+  padding-top: 10px;
+}
+.Btn{
+  padding: 4px 12px;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  background-color: black;
+  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.Btn:hover{
+  background-color: green;
+  border-color: white;
+}
+.view{
+  text-decoration: none;
+  color: white;
+  margin: 20px;
+}
+.profileBtn{
+  font-size: larger;
+  font-weight: 500;
+}
